@@ -1,0 +1,23 @@
+# Dependencies
+node_modules
+
+# Build output
+dist
+dist-ssr
+*.local
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# OS and editors
+.DS_Store
+.idea
+.vscode/*
+*.log
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
